@@ -1,0 +1,20 @@
+# Tested with Python 3.13 in the build environment; all pins have wheels for Python 3.12 (target).
+# Install:  python3.12 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+shap==0.54.1
+matplotlib==3.11.2
+fastapi==0.165.2
+starlette==1.7.0
+uvicorn==0.54.0
+pydantic==2.13.5
+# --- tests / notebook / report generation (optional at run time) ---
+pytest==9.1.1
+httpx2==2.13.1   # Starlette 1.7 TestClient imports httpx2 (httpx is deprecated there); needs Python >=3.10
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+playwright==1.63.0
